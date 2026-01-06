@@ -1,0 +1,50 @@
+.home-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0 50px;
+  background-color: black; /* background black */
+  color: skyblue;          /* text skyblue */
+}
+
+.text-section {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.typing-animation {
+  font-size: 1.2rem;
+  line-height: 1.6;
+   color:white; 
+}
+
+/* IMAGE SECTION */
+.image-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-img {
+  width: 250px;         /* adjust size */
+  height: 250px;        /* adjust size */
+  border-radius: 50%;   /* makes it circular */
+  object-fit: cover;
+  border: 4px solid skyblue;
+  box-shadow: 0 0 20px skyblue;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* BUBBLE FLOAT ANIMATION */
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
